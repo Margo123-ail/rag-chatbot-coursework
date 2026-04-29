@@ -1,0 +1,8 @@
+﻿venv/
+chroma_db/
+chat_history.db
+*.pyc
+__pycache__/
+.env
+.DS_Store
+*.log
